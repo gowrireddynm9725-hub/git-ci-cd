@@ -4,6 +4,3 @@ ci/cd is for jenkins
 docker is a container
 kuberneters is otchestration toll
 terraform isIAC tool
-jfrog
-nexus
-sonarqube
